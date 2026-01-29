@@ -1,0 +1,1 @@
+Add your photos here (e.g. for Memories page). Use images/your-photo.jpg in HTML.
