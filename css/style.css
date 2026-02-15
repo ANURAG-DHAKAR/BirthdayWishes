@@ -1862,3 +1862,97 @@ main {
     font-size: clamp(0.9rem, 3.5vw, 1rem);
   }
 }
+/* ============================= */
+/* 🌸 GLOBAL FADE ANIMATION */
+/* ============================= */
+
+.page {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+/* When page becomes visible */
+.page.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ============================= */
+/* 💖 HERO TEXT FADE */
+/* ============================= */
+
+.hero h1,
+.hero .subtitle,
+.scroll-hint {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.5s ease forwards;
+}
+
+.hero .subtitle {
+  animation-delay: 0.4s;
+}
+
+.scroll-hint {
+  animation-delay: 0.8s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================= */
+/* 🎂 MODAL FADE */
+/* ============================= */
+
+.modal-overlay,
+.cake-modal {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.modal-overlay.active,
+.cake-modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+/* ============================= */
+/* 💌 CARD FADE HOVER */
+/* ============================= */
+
+.quality-card,
+.polaroid,
+.wish-item {
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.quality-card:hover,
+.polaroid:hover,
+.wish-item:hover {
+  transform: translateY(-8px);
+}
+
+
+/* ============================= */
+/* 🎉 THANK YOU HEART FADE */
+/* ============================= */
+
+.thank-you-hearts span {
+  opacity: 0;
+  animation: fadeHeart 2s infinite alternate ease-in-out;
+}
+
+@keyframes fadeHeart {
+  to {
+    opacity: 1;
+  }
+}
